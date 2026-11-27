@@ -84,6 +84,11 @@ footer{padding:48px 0;font-size:.85rem;opacity:.7}footer .wrap{display:flex;just
 @media (max-width:1023px){.hero-copy,.hero-meta,.split>.l,.split>.r{grid-column:1/-1}.nav ul{display:none}.tlist{columns:1}.offer{grid-template-columns:1fr}}
 @media (max-width:1023px){.teamwrap,.proofgrid{grid-template-columns:1fr}.g1,.g2,.g3{grid-column:1/-1;grid-row:auto}.offer .full{columns:1}}
 @media (max-width:767px){.compare{grid-template-columns:1fr}.vs{text-align:center}form{grid-template-columns:1fr}.row summary{grid-template-columns:64px 1fr 32px}.row p{padding-left:64px}.stage{aspect-ratio:4/3}}
+@media (max-width:600px){.nav{padding:8px 8px 8px 16px}.nav .cta{padding:.6rem 1.1rem;font-size:.9rem;white-space:nowrap}.nav .lg{display:none}.brand{font-size:.95rem;max-width:58vw}
+.hero h1{font-size:clamp(2.1rem,10.5vw,2.8rem);overflow-wrap:break-word}.hero .lede{font-size:1.05rem}.actions a{flex:1 1 100%;text-align:center;justify-content:center}
+.hero-meta{max-width:100%;margin-right:0}a,button,select,input{min-height:44px}.ghost,.cta{display:inline-flex;align-items:center}
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:8px;padding:8px;border-radius:999px}.mbar a{flex:1;text-align:center;justify-content:center;font-size:.95rem}body{padding-bottom:84px}}
+@media (min-width:601px){.mbar{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style></head><body>
 <div style="background:#111;color:#fff;text-align:center;font-size:.8rem;padding:.55rem 1rem;position:relative;z-index:60">Concept preview by ShadowStudio — not the official website of Dr. Tooshar&#x27;z Multispeciality Dental Clinic. Images are illustrative.</div>
@@ -91,7 +96,7 @@ footer{padding:48px 0;font-size:.85rem;opacity:.7}footer .wrap{display:flex;just
 <a href="#main" class="ghost" style="position:absolute;left:-999px" onfocus="this.style.left='8px'">Skip to content</a>
 <header class="nav glass"><span class="brand">Dr. Tooshar&#x27;z Multispeciality Dental Clinic</span>
 <nav aria-label="Primary"><ul><li><a href="#treatments">Treatments</a></li><li><a href="#team">Team</a></li><li><a href="#visit">Visit</a></li></ul></nav>
-<a class="cta" href="#book">Book a consultation</a></header>
+<a class="cta" href="#book">Book<span class="lg"> a consultation</span></a></header>
 <main id="main">
 <section class="hero"><div class="wrap">
  <div class="hero-grid"><div class="hero-copy"><p class="eyebrow">Dr. Tushar Suneja · Lajpat Nagar I</p><h1>Dentistry, Reimagined.</h1><p class="lede">Cosmetic dentistry, implants and aligners led by Dr. Tushar Suneja.</p>
@@ -138,4 +143,5 @@ document.querySelectorAll('[role=tab]').forEach(t=>t.addEventListener('click',()
 const s=document.querySelector('.search');if(s){const f=q=>document.querySelectorAll('.dcard').forEach(c=>c.style.display=c.dataset.f.toLowerCase().includes(q.toLowerCase())?'':'none');s.addEventListener('input',()=>f(s.value));
 document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{const on=!ch.classList.contains('on');document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));if(on)ch.classList.add('on');s.value=on?ch.dataset.f:'';f(s.value)}));}
 document.querySelector('form').addEventListener('submit',ev=>{ev.preventDefault();const f=ev.target,m=f.querySelector('.msg');if(!f.checkValidity()){m.textContent='Please enter your name and a valid phone number.';f.reportValidity();return}m.textContent='Demo only — in the live site this request would go to the clinic.'});
-</script></body></html>
+</script>
+<div class="mbar glass"><a class="ghost glass-btn" href="tel:+919971638580">Call</a><a class="cta" href="#book">Book a visit</a></div></body></html>
