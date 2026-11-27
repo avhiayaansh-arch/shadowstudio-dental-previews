@@ -1,0 +1,8 @@
+build.py
+build2.py
+make_pdf.py
+*.json
+*.md
+.claude/
+Image-Prompts-ChatGPT.pdf
+.DS_Store
